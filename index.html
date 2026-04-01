@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Galal | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --accent: #00f2fe;
+            --accent-2: #4facfe;
+            --bg: #0b0f19;
+            --card-bg: #161b22;
+            --text: #e6edf3;
+            --text-dim: #8b949e;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
+        body { background-color: var(--bg); color: var(--text); overflow-x: hidden; line-height: 1.8; }
+        a { text-decoration: none; color: inherit; }
+
+        /* Background Animation */
+        .bg-glow {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 50%, #1c2538 0%, #0b0f19 100%);
+            z-index: -1;
+        }
+
+        .container { max-width: 1200px; margin: auto; padding: 20px; }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(0, 242, 254, 0.05) 0%, transparent 70%);
+        }
+
+        .profile-wrapper {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 200px; height: 200px; border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            border: 3px solid var(--accent);
+            object-fit: cover;
+            animation: morph 8s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+        }
+
+        h1 { font-size: 3.5rem; font-weight: 900; background: linear-gradient(to right, var(--accent), var(--accent-2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-tags { margin-top: 15px; font-size: 1.2rem; color: var(--text-dim); }
+
+        /* Section Styling */
+        section { padding: 80px 0; border-bottom: 1px solid #21262d; }
+        .section-header { margin-bottom: 50px; }
+        .section-header h2 { font-size: 2.5rem; color: var(--accent); }
+
+        /* Projects Section - Deep Details */
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid #30363d;
+            transition: 0.4s;
+        }
+        .project-card:hover { border-color: var(--accent); transform: scale(1.01); }
+        .project-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .project-role { color: var(--accent-2); font-weight: bold; font-size: 0.9rem; border: 1px solid var(--accent-2); padding: 2px 12px; border-radius: 50px; }
+        
+        .feature-list { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 20px 0; }
+        .feature-item { font-size: 0.95rem; display: flex; align-items: center; gap: 10px; }
+        .feature-item i { color: var(--accent); font-size: 0.8rem; }
+
+        /* Education & Skills */
+        .grid-half { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .edu-item { border-right: 2px solid var(--accent); padding-right: 20px; margin-bottom: 30px; position: relative; }
+        .edu-item::before { content: ''; position: absolute; right: -9px; top: 0; width: 15px; height: 15px; background: var(--accent); border-radius: 50%; }
+
+        .skill-tag { 
+            display: inline-block; background: #21262d; color: var(--accent); 
+            padding: 8px 18px; border-radius: 8px; margin: 5px; font-weight: 600;
+            border: 1px solid #30363d;
+        }
+
+        .contact-bar { margin-top: 40px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+        .contact-btn { background: #21262d; padding: 12px 25px; border-radius: 12px; border: 1px solid #30363d; transition: 0.3s; }
+        .contact-btn:hover { background: var(--accent); color: #000; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .grid-half, .feature-list { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <div class="container">
+        <header>
+            <div class="profile-wrapper">
+                <img src="YOUR_IMAGE_PATH.jpg" alt="Mohamed Galal" class="profile-img">
+            </div>
+            <h1>محمد جلال حسن عثمان</h1>
+            <p class="hero-tags">Data Scientist | Backend Developer | IT Specialist</p>
+            <p style="max-width: 700px; margin-top: 20px; color: var(--text-dim);">
+                طالب في الفرقة الثانية بجامعة حلوان التكنولوجية الدولية. متخصص في تحويل البيانات المعقدة إلى حلول ذكية وبناء الأنظمة الخلفية القوية. أجمع بين الرؤية التحليلية لعلم البيانات والاحترافية التقنية في إدارة السيرفرات.
+            </p>
+            <div class="contact-bar">
+                <a href="https://www.linkedin.com/in/mohamed-galal-95185826a" class="contact-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="mailto:mohemad338800@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+                <a href="tel:01129679495" class="contact-btn"><i class="fas fa-phone"></i> Contact</a>
+            </div>
+        </header>
+
+        <section id="projects">
+            <div class="section-header">
+                <h2>المشاريع الاحترافية</h2>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>نظام شركة شحن موفيزا (Moviza System)</h3>
+                    <span class="project-role">Lead Developer</span>
+                </div>
+                <p>قمت بتصميم وبناء نظام إدارة لوجستي كامل من الصفر لشركة شحن ناشئة، مع التركيز على استقرار النظام تحت ضغط العمل العالي.</p>
+                <div class="feature-list">
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> ربط دومين احترافي ورفع النظام على سيرفر VPS.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> هيكلة قاعدة بيانات PostgreSQL لإدارة آلاف الطرود.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> لوحة تحكم ذكية لمتابعة حالة الشحنات والمناديب.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> نظام مالي متكامل لحساب الأرباح والعمولات.</div>
+                </div>
+                <div class="tags">
+                    <span class="skill-tag">PostgreSQL</span> <span class="skill-tag">VPS Deployment</span> <span class="skill-tag">Backend Dev</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>مشروع حجوزاتي (Hujuzati App)</h3>
+                    <span class="project-role">Backend Team Member</span>
+                </div>
+                <p>مشروع جامعي متطور بالتعاون مع Doers Team لحل أزمة الانتظار في المستشفيات العامة وتسهيل الوصول للرعاية الصحية.</p>
+                <div class="feature-list">
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> تطوير الـ Backend باستخدام Node.js/Django لتأمين بيانات المرضى.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> دمج تقنيات التشفير لضمان سرية السجلات الطبية.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> بناء APIs لربط واجهات التطبيق (Flutter) بقاعدة البيانات.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> نظام جدولة ذكي لتقليل وقت الانتظار الفعلي.</div>
+                </div>
+                <div class="tags">
+                    <span class="skill-tag">Security & Encryption</span> <span class="skill-tag">API Development</span> <span class="skill-tag">Team Collaboration</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>منصة بلدي الخدمية</h3>
+                    <span class="project-role">Full-Stack Developer</span>
+                </div>
+                <p>منصة تفاعلية تهدف لربط المواطنين في الأحياء المختلفة بالخدمات المحلية وإرسال الشكاوى إلكترونياً.</p>
+                <div class="feature-list">
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> بناء لوحة تقارير تحليلية لتقييم أداء الخدمات.</div>
+                    <div class="feature-item"><i class="fas fa-check-circle"></i> نظام إدارة صلاحيات متطور للمشرفين والمستخدمين.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid-half">
+            <div>
+                <div class="section-header"><h2>التعليم</h2></div>
+                <div class="edu-item">
+                    <h4>جامعة حلوان التكنولوجية الدولية</h4>
+                    <p>بكالوريوس تكنولوجيا المعلومات - شعبة علم البيانات</p>
+                    <small>2024 - حالياً</small>
+                </div>
+                <div class="edu-item">
+                    <h4>مدرسة المستقبل الحديثة التكنولوجية</h4>
+                    <p>تخصص فني حاسب آلي وشبكات (IT)</p>
+                    <small>التقدير: امتياز (94%) | خريج 2023</small>
+                </div>
+            </div>
+            <div>
+                <div class="section-header"><h2>المهارات</h2></div>
+                <div>
+                    <span class="skill-tag">Python (Pandas, NumPy)</span>
+                    <span class="skill-tag">SQL & PostgreSQL</span>
+                    <span class="skill-tag">Linux Administration</span>
+                    <span class="skill-tag">AI & Machine Learning</span>
+                    <span class="skill-tag">Data Visualization</span>
+                    <span class="skill-tag">Cybersecurity Basics</span>
+                    <span class="skill-tag">Photoshop & Montage</span>
+                </div>
+            </div>
+        </section>
+
+        <footer style="text-align: center; padding: 40px; color: var(--text-dim);">
+            <p>محمد جلال - متخصص علم بيانات ومطور نظم © 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
